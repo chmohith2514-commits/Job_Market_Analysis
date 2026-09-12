@@ -1,0 +1,163 @@
+JOB MARKET ANALYSIS
+
+1. INTRODUCTION
+
+This project focuses on analyzing job market data to understand job opportunities, salary trends, industries, locations, and required qualifications. The analysis helps identify important patterns in the job market and provides useful insights for job seekers and organizations.
+
+2. OBJECTIVES
+
+• Analyze job postings based on location and industry.
+• Identify common job roles in the dataset.
+• Understand salary variations across job roles and industries.
+• Analyze the relationship between education and salary.
+• Identify companies with more job openings.
+• Create interactive dashboards using Power BI.
+
+3. DATASET DESCRIPTION
+
+The dataset contains 742 rows and 42 columns. During data cleaning, one completely empty column was removed, resulting in 742 rows and 41 columns in the cleaned dataset.
+The dataset contains information about different job postings. It includes job titles, company names, locations, ratings, salary details, industries, sectors, education requirements, company size, ownership type, and work location.
+
+4. TOOLS USED
+
+• Python – Data cleaning and exploratory data analysis
+• Pandas – Data manipulation
+• Matplotlib – Data visualization
+• MySQL – SQL analysis
+• Power BI – Interactive dashboard creation
+• Microsoft Excel/CSV – Data storage and handling
+
+5. DATA CLEANING AND PREPROCESSING
+
+The dataset was checked for missing values, duplicate records, and incorrect entries. Empty columns were removed from the dataset. Missing and invalid values were handled appropriately. The cleaned dataset was then saved as a separate CSV file for further analysis.
+
+6. SQL ANALYSIS
+
+SQL queries were used to analyze the job market data. The analysis included:
+
+• Total number of job postings
+• Job postings by location
+• Average salary by location
+• Job postings by industry
+• Companies with more job openings
+• Most common job titles
+• Salary comparison between job roles
+• Education-wise salary analysis
+• Seniority-wise job analysis
+• Salary analysis by company size and work mode
+
+6.1 SQL OUTPUTS
+
+1. States with Most Job Postings
+
+New York, NY – 55 job postings
+San Francisco, CA – 49 job postings
+Cambridge, MA – 47 job postings
+Chicago, IL – 32 job postings
+Boston, MA – 23 job postings
+
+2. Average Minimum and Maximum Salary by State
+
+The output shows the average minimum and maximum salary ranges for each state.
+
+3. Average Salary by State
+
+The output displays the average salary offered in each state.
+
+4. Top 5 Industries with Maximum Job Postings
+
+Biotech & Pharmaceuticals – 112 postings
+Insurance Carriers – 63 postings
+Computer Hardware & Software – 59 postings
+IT Services – 50 postings
+Health Care Services & Hospitals – 49 postings
+
+5. Companies with Maximum Job Openings
+
+The output identifies the companies with the highest number of job openings.
+
+6. Job Titles with Most Job Postings
+
+Data Scientist – 313 postings
+Other Scientist – 143 postings
+Data Engineer – 119 postings
+Analyst – 101 postings
+Machine Learning Engineer – 22 postings
+
+7. Salary of Job Titles with Most Job Postings
+
+Director – 130.80K
+Machine Learning Engineer – 126.43K
+Data Scientist – 118.29K
+Data Engineer – 105.40K
+Analyst – 66.11K
+
+8. Skills Required by Companies
+
+The output shows the demand for Python, Spark, AWS, Excel, and SQL across different job titles.
+
+7. KEY INSIGHTS
+
+7.1 LOCATION ANALYSIS
+
+The analysis shows that major cities such as New York, San Francisco, and Cambridge have a high number of job postings. This indicates that these locations provide more employment opportunities in the analyzed dataset.
+
+7.2 INDUSTRY ANALYSIS
+
+Biotechnology, insurance, software, IT services, and healthcare-related industries have a strong presence in the dataset. These industries offer several opportunities for data-related professionals.
+
+7.3 JOB TITLE ANALYSIS
+
+Data Scientist, Data Engineer, Analyst, and other science-related roles are commonly available. Data Scientist and Data Engineer roles are important job categories in the dataset.
+
+7.4 SALARY ANALYSIS
+
+Salary varies depending on job role, location, industry, company, and experience level. Senior and specialized technical roles generally offer better salary opportunities.
+
+7.5 EDUCATION ANALYSIS
+
+The analysis shows that education qualification can influence salary levels. However, salary also depends on skills, experience, job role, and industry.
+
+7.6 COMPANY ANALYSIS
+
+Some companies have more job openings than others. This helps identify organizations that are actively hiring for data-related positions.
+
+7.7 SENIORITY ANALYSIS
+
+The dataset contains more senior-level job records compared to junior-level records. This indicates that experienced professionals are highly represented in the available job postings.
+
+7.8 WORK MODE ANALYSIS
+
+Job postings are available across different work locations, including on-site and other work modes. Salary levels vary depending on the work location and job role.
+
+8. POWER BI DASHBOARDS
+
+Two interactive dashboards were created using Power BI.
+
+Dashboard 1: Job Market Overview
+
+This dashboard presents job postings by location, industry, company, and job title. It also includes important summary cards and slicers for interactive filtering.
+
+Dashboard 2: Salary and Workforce Analysis
+
+This dashboard focuses on salary trends across education levels, job titles, industries, and work modes. Users can apply filters to compare different job categories.
+
+
+9. RECOMMENDATIONS
+
+• Job seekers should focus on developing skills related to data science, data engineering, SQL, Python, and analytics.
+• Professionals should compare job opportunities across different locations and industries.
+• Companies can use this analysis to understand hiring trends.
+• Candidates should consider skills, experience, education, and job role while evaluating salary opportunities.
+• Further analysis can be performed using updated job market data.
+
+10. LIMITATIONS
+
+• The dataset represents only a limited set of job postings.
+• Some records contain unknown or incomplete information.
+• Salary information may vary from the actual offered salary.
+• The analysis is based on the available dataset and may not represent the complete job market.
+
+11. CONCLUSION
+
+The Job Market Analysis project provides useful insights into job roles, industries, locations, salary trends, and qualifications. Python was used for data cleaning and analysis, SQL was used for data exploration, and Power BI was used to create interactive dashboards. The project helps understand job market patterns and supports better career and hiring decisions.
